@@ -1,0 +1,6 @@
+name=input("Enter your name : ")
+dno=input("Enter your door number : ")
+area=input("Enter your area : ")
+print("Name : ",name)
+print("Door Number :",dno)
+print("Area :",area)
